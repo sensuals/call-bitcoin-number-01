@@ -8,10 +8,10 @@ offline and deterministic: every run writes the same bytes.
 import os
 
 ENTRY = (
-    "Bitcoin $38,420 at 00:00 UTC 8 December 2026: Monday ETFs reopen on a "
-    "$1.25B 2-session outflow, accounts 3.09 long, so dealers hedging 3,600 BTC "
-    "of sub-$40k puts sell more spot as it falls, cascading stops past $40,797 "
-    "to the $38,418 shelf, 12% under $43,900; wrong above $45,500."
+    "Bitcoin $40,420 at 00:00 UTC 8 December 2026: Monday ETFs reopen after a "
+    "$1.25B exit, 32,367 BTC of Dec 3-5 retail deposits sit on Binance and "
+    "accounts are 3.09 long, so dealers hedging 3,600 BTC of sub-$40k puts "
+    "sell into falls, running stops under $40,833; wrong above $45,500."
 )
 
 
